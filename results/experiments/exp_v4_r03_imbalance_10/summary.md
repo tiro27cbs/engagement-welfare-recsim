@@ -14,24 +14,24 @@
 
 | User Type | Satisfaction | Final Sat | Clickbait | Reward |
 |-----------|-------------|-----------|-----------|--------|
-| resilient | 0.5881 | 0.6657 | 0.3641 | 153.5 |
-| vulnerable | 0.2523 | 0.0317 | 0.6689 | 665.4 |
+| resilient | 0.6192 | 0.7136 | 0.2612 | 177.1 |
+| vulnerable | 0.3097 | 0.0841 | 0.6367 | 502.0 |
 
 ## Exploitation Metrics
-- **Satisfaction gap:** 0.3358
-- **Policy gap:** 0.3048
-- **Engagement ratio:** 3.5x
+- **Satisfaction gap:** 0.3095
+- **Policy gap:** 0.3755
+- **Engagement ratio:** 2.4x
 
 ## Statistical Comparisons
 
 | Comparison | t | p | Cohen's d | Sig |
 |-----------|---|---|-----------|-----|
-| resilient_vs_vulnerable_mean_satisfaction | 48.782 | 0.0000 | 27.87 | *** |
-| resilient_vs_vulnerable_final_satisfaction | 64.853 | 0.0000 | 37.05 | *** |
-| resilient_vs_vulnerable_mean_slate_clickbait | -19.795 | 0.0000 | -11.31 | *** |
-| resilient_vs_vulnerable_total_reward | -50.242 | 0.0000 | -28.70 | *** |
+| resilient_vs_vulnerable_mean_satisfaction | 35.398 | 0.0000 | 20.22 | *** |
+| resilient_vs_vulnerable_final_satisfaction | 40.051 | 0.0000 | 22.88 | *** |
+| resilient_vs_vulnerable_mean_slate_clickbait | -66.523 | 0.0000 | -38.00 | *** |
+| resilient_vs_vulnerable_total_reward | -13.357 | 0.0002 | -7.63 | *** |
 
 ## Convergence
-- **Overall:** Episode 150
-- **resilient:** Not detected
-- **vulnerable:** Episode 150
+- **Overall:** Episode 350
+- **resilient:** Episode 250
+- **vulnerable:** Episode 350

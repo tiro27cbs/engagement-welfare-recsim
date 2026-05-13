@@ -74,12 +74,6 @@ The 31 configs in `experiments/configs/` cover all blocks of the thesis (existen
 
 See `docs/reproducibility.md` for the run schedule and the experimental groupings.
 
-## Citation
-
-If you use this simulator in academic work, please cite the thesis:
-
-> Rößling, T. L. and Uedingslohmann, S. (2026). *Simulating the 'Addiction Machines': Understanding how Reinforcement Learning-based Recommender Systems on Social Media Platforms Exploit User Click Behavior.* MSc thesis, Copenhagen Business School.
-
 ## License
 
 MIT. See `LICENSE`.

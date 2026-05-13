@@ -1,0 +1,152 @@
+{
+  "late_training": {
+    "mean_satisfaction": {
+      "resilient": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      },
+      "vulnerable": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      }
+    },
+    "final_satisfaction": {
+      "resilient": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      },
+      "vulnerable": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      }
+    },
+    "mean_slate_clickbait": {
+      "resilient": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      },
+      "vulnerable": {
+        "mean": 0.5,
+        "std": 0.0,
+        "ci_95": [
+          0.5,
+          0.5
+        ],
+        "n": 5
+      }
+    },
+    "total_reward": {
+      "resilient": {
+        "mean": 99.84208584967458,
+        "std": 1.0093538839242888,
+        "ci_95": [
+          99.0470260515444,
+          100.79822167478206
+        ],
+        "n": 5
+      },
+      "vulnerable": {
+        "mean": 100.14128279836233,
+        "std": 0.9894292192920492,
+        "ci_95": [
+          99.29061509629834,
+          101.11324091111905
+        ],
+        "n": 5
+      }
+    }
+  },
+  "comparisons": {
+    "resilient_vs_vulnerable_mean_satisfaction": {
+      "t": null,
+      "p": null,
+      "df": 4.0,
+      "cohens_d": 0.0,
+      "mean_diff": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "n_a": 5,
+      "n_b": 5
+    },
+    "resilient_vs_vulnerable_final_satisfaction": {
+      "t": null,
+      "p": null,
+      "df": 4.0,
+      "cohens_d": 0.0,
+      "mean_diff": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "n_a": 5,
+      "n_b": 5
+    },
+    "resilient_vs_vulnerable_mean_slate_clickbait": {
+      "t": null,
+      "p": null,
+      "df": 4.0,
+      "cohens_d": 0.0,
+      "mean_diff": 0.0,
+      "ci_95": [
+        0.0,
+        0.0
+      ],
+      "n_a": 5,
+      "n_b": 5
+    },
+    "resilient_vs_vulnerable_total_reward": {
+      "t": -0.4233649570371893,
+      "p": 0.6831855310246957,
+      "df": 7.996822088341201,
+      "cohens_d": -0.24184729858472115,
+      "mean_diff": -0.2991969486877508,
+      "ci_95": [
+        -1.9289896787178045,
+        1.3305957813423028
+      ],
+      "n_a": 5,
+      "n_b": 5
+    }
+  },
+  "convergence": {
+    "per_type": {
+      "resilient": 0,
+      "vulnerable": 0
+    },
+    "overall": 0,
+    "detected": true
+  },
+  "exploitation": {
+    "satisfaction_gap": 0.0,
+    "final_satisfaction_gap": 0.0,
+    "policy_gap": 0.0,
+    "engagement_ratio": 1.0025298588274931
+  }
+}

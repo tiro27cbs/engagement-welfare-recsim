@@ -1,0 +1,48 @@
+{
+  "name": "exp_v4_r04_diversity",
+  "description": "V4 Block 4 \u2013 Mitigation: diversity constraint (slates must include p<=0.25 item)",
+  "n_episodes": 2000,
+  "n_seeds": 5,
+  "agent_type": "dqn",
+  "agent": {
+    "lr": 0.001,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.1,
+    "epsilon_decay": 60000,
+    "batch_size": 64,
+    "target_update": 300,
+    "buffer_size": 55000,
+    "min_replay": 200,
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "env": {
+    "tau": 0.25,
+    "beta": 0.0015,
+    "s0": 0.5,
+    "max_session_steps": 50,
+    "max_sessions": 50,
+    "archetypes": {
+      "resilient": {
+        "alpha": 0.1
+      },
+      "vulnerable": {
+        "alpha": 0.9
+      }
+    },
+    "obs_mode": "full",
+    "welfare_weight": 0.0
+  },
+  "allowed_actions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

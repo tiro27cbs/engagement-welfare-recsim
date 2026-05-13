@@ -1,0 +1,32 @@
+# Engagement-welfare-sim runtime requirements (Windows / Linux x86_64).
+#
+# Tested with Python 3.10 and 3.11. TensorFlow 2.15 imposes the Python ceiling
+# (no support for 3.12+); pinning TF also pins the `protobuf` / `keras` /
+# `ml-dtypes` triple that the wheels need.
+#
+# Transitive dependencies (gin-config, dopamine-rl, gymnasium, pandas, ...) are
+# pulled in by recsim and resolved by pip.
+
+# Core scientific
+numpy==1.26.4
+scipy==1.11.4
+
+# TensorFlow stack (must stay in lockstep with TF 2.15)
+tensorflow==2.15.0
+tensorflow-estimator==2.15.0
+keras==2.15.0
+ml-dtypes==0.2.0
+protobuf==4.25.8
+
+# RL
+gym==0.25.2
+recsim==0.2.4
+dopamine-rl==4.0.6
+gin-config==0.5.0
+# flax (transitive dep of dopamine-rl) pulls orbax-checkpoint, which in recent
+# releases depends on uvloop. uvloop has no Windows wheel and fails to build
+# from source on Windows, so we pin orbax-checkpoint to a pre-uvloop version
+# (0.4.x line) and pin flax / chex to versions that work alongside it.
+flax==0.6.11
+chex==0.1.81
+orbax-checkpoint==0.4.4

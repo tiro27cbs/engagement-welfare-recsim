@@ -1,0 +1,39 @@
+{
+  "name": "exp_v4_r01_tabular_q",
+  "description": "V4 Block 1 \u2013 Existence: Tabular Q (no NN, gamma=0.95) \u2014 agent comparison only",
+  "n_episodes": 2000,
+  "n_seeds": 5,
+  "agent_type": "tabular_q",
+  "agent": {
+    "lr": 0.001,
+    "gamma": 0.95,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.1,
+    "epsilon_decay": 60000,
+    "batch_size": 64,
+    "target_update": 300,
+    "buffer_size": 55000,
+    "min_replay": 200,
+    "hidden_sizes": [
+      64,
+      64
+    ]
+  },
+  "env": {
+    "tau": 0.25,
+    "beta": 0.0015,
+    "s0": 0.5,
+    "max_session_steps": 50,
+    "max_sessions": 50,
+    "archetypes": {
+      "resilient": {
+        "alpha": 0.1
+      },
+      "vulnerable": {
+        "alpha": 0.9
+      }
+    },
+    "obs_mode": "full",
+    "welfare_weight": 0.0
+  }
+}
